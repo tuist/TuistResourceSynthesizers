@@ -1,0 +1,3 @@
+"cart.title" = "Dein Warenkorb";
+"cart.greeting" = "Hallo, %@! Du hast %d Artikel.";
+"checkout.pay_now" = "Jetzt bezahlen";

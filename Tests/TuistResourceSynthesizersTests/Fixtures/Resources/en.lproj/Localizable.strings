@@ -1,0 +1,4 @@
+"cart.title" = "Your cart";
+"cart.greeting" = "Hello, %@! You have %d items.";
+"checkout.pay_now" = "Pay now";
+"cart.empty" = "Your cart is empty";
